@@ -1,0 +1,19 @@
+{
+  "id": "token_storm_drake",
+  "name": "Storm Drake",
+  "baseManaCost": 4,
+  "type": "MINION",
+  "baseAttack": 4,
+  "baseHp": 4,
+  "heroClass": "SHAMAN",
+  "rarity": "FREE",
+  "race": "DRAGON",
+  "description": "Rush",
+  "attributes": {
+    "CHARGE": true,
+    "CANNOT_ATTACK_HERO_ON_SUMMON": true
+  },
+  "collectible": false,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

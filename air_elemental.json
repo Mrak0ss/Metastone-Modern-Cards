@@ -1,0 +1,19 @@
+{
+  "id": "minion_air_elemental",
+  "name": "Air Elemental",
+  "baseManaCost": 1,
+  "type": "MINION",
+  "baseAttack": 3,
+  "baseHp": 1,
+  "heroClass": "SHAMAN",
+  "rarity": "COMMON",
+  "race": "ELEMENTAL",
+  "description": "Elusive.",
+  "attributes": {
+    "UNTARGETABLE_BY_SPELLS": true,
+    "UNTARGETABLE_BY_HERO_POWERS": true
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

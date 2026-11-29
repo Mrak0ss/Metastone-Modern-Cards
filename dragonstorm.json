@@ -1,0 +1,23 @@
+{
+  "id": "spell_dragonstorm",
+  "name": "Dragonstorm",
+  "baseManaCost": 9,
+  "type": "SPELL",
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "description": "Transform your minions into Legendary Dragons.",
+  "targetSelection": "NONE",
+  "spell": {
+    "class": "TransformToRandomMinionSpell",
+    "target": "FRIENDLY_MINIONS",
+    "cardFilter": {
+      "class": "CardFilter",
+      "cardType": "MINION",
+      "race": "DRAGON",
+      "rarity": "LEGENDARY"
+    }
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

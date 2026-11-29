@@ -1,0 +1,21 @@
+{
+  "id": "token_storm_egg",
+  "name": "Storm Egg",
+  "baseManaCost": 1,
+  "type": "MINION",
+  "baseAttack": 0,
+  "baseHp": 3,
+  "heroClass": "SHAMAN",
+  "rarity": "FREE",
+  "description": "Deathrattle: Summon a 4/4 Storm Drake with Rush.",
+  "deathrattle": {
+    "class": "SummonSpell",
+    "card": "token_storm_drake"
+  },
+  "attributes": {
+    "DEATHRATTLES": true
+  },
+  "collectible": false,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

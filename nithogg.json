@@ -1,0 +1,28 @@
+{
+  "id": "minion_nithogg",
+  "name": "Nithogg",
+  "baseManaCost": 6,
+  "type": "MINION",
+  "baseAttack": 5,
+  "baseHp": 5,
+  "heroClass": "SHAMAN",
+  "rarity": "LEGENDARY",
+  "race": "DRAGON",
+  "description": "Battlecry: Summon two 0/3 Storm Eggs. They hatch into 4/4 Storm Drakes with Rush next turn.",
+  "battlecry": {
+    "targetSelection": "NONE",
+    "spell": {
+      "class": "SummonSpell",
+      "cards": [
+        "token_storm_egg",
+        "token_storm_egg"
+      ]
+    }
+  },
+  "attributes": {
+    "BATTLECRY": true
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}
