@@ -1,0 +1,29 @@
+{
+  "id": "spell_mega_horn",
+  "name": "Mega Horn",
+  "baseManaCost": 6,
+  "type": "SPELL",
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "description": "Give a minion +5/+5 and Taunt.",
+  "targetSelection": "MINIONS",
+  "spell": {
+    "class": "MetaSpell",
+    "spells": [
+      {
+        "class": "BuffSpell",
+        "target": "TARGET",
+        "attackBonus": 5,
+        "hpBonus": 5
+      },
+      {
+        "class": "AddAttributeSpell",
+        "target": "TARGET",
+        "attribute": "TAUNT"
+      }
+    ]
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

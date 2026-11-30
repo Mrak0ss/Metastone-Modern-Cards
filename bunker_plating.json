@@ -1,0 +1,29 @@
+{
+  "id": "spell_bunker_plating",
+  "name": "Bunker Plating",
+  "baseManaCost": 6,
+  "type": "SPELL",
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "description": "Give a minion +5/+5 and Divine Shield.",
+  "targetSelection": "MINIONS",
+  "spell": {
+    "class": "MetaSpell",
+    "spells": [
+      {
+        "class": "BuffSpell",
+        "target": "TARGET",
+        "attackBonus": 5,
+        "hpBonus": 5
+      },
+      {
+        "class": "AddAttributeSpell",
+        "target": "TARGET",
+        "attribute": "DIVINE_SHIELD"
+      }
+    ]
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

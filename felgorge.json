@@ -1,0 +1,25 @@
+{
+  "id": "minion_valdris_felgorge",
+  "name": "Valdris Felgorge",
+  "baseManaCost": 5,
+  "type": "MINION",
+  "baseAttack": 4,
+  "baseHp": 4,
+  "heroClass": "WARLOCK",
+  "rarity": "LEGENDARY",
+  "description": "Battlecry: Draw 4 cards.",
+  "battlecry": {
+    "targetSelection": "NONE",
+    "spell": {
+      "class": "DrawCardSpell",
+      "targetPlayer": "SELF",
+      "value": 4
+    }
+  },
+  "attributes": {
+    "BATTLECRY": true
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

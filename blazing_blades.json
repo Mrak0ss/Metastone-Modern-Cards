@@ -1,0 +1,29 @@
+{
+  "id": "spell_blazing_blades",
+  "name": "Blazing Blades",
+  "baseManaCost": 6,
+  "type": "SPELL",
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "description": "Give a minion +5/+5 and Windfury.",
+  "targetSelection": "MINIONS",
+  "spell": {
+    "class": "MetaSpell",
+    "spells": [
+      {
+        "class": "BuffSpell",
+        "target": "TARGET",
+        "attackBonus": 5,
+        "hpBonus": 5
+      },
+      {
+        "class": "AddAttributeSpell",
+        "target": "TARGET",
+        "attribute": "WINDFURY"
+      }
+    ]
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

@@ -1,0 +1,46 @@
+{
+  "id": "minion_menagerie_mug",
+  "name": "Menagerie Mug",
+  "baseManaCost": 2,
+  "type": "MINION",
+  "baseAttack": 2,
+  "baseHp": 2,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "description": "Battlecry: Give 3 random friendly minions +1/+1.",
+  "battlecry": {
+    "targetSelection": "NONE",
+    "spell": {
+      "class": "MetaSpell",
+      "spells": [
+        {
+          "class": "BuffSpell",
+          "target": "FRIENDLY_MINIONS",
+          "attackBonus": 1,
+          "hpBonus": 1,
+          "randomTarget": true
+        },
+        {
+          "class": "BuffSpell",
+          "target": "FRIENDLY_MINIONS",
+          "attackBonus": 1,
+          "hpBonus": 1,
+          "randomTarget": true
+        },
+        {
+          "class": "BuffSpell",
+          "target": "FRIENDLY_MINIONS",
+          "attackBonus": 1,
+          "hpBonus": 1,
+          "randomTarget": true
+        }
+      ]
+    }
+  },
+  "attributes": {
+    "BATTLECRY": true
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

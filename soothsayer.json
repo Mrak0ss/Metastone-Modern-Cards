@@ -1,0 +1,37 @@
+{
+  "id": "minion_soothsayer",
+  "name": "Soothsayer",
+  "baseManaCost": 7,
+  "type": "MINION",
+  "baseAttack": 6,
+  "baseHp": 6,
+  "heroClass": "PRIEST",
+  "rarity": "RARE",
+  "race": "TAUREN",
+  "description": "Taunt. Deathrattle: Restore 6 Health to your hero. Summon a random 6-Cost minion.",
+  "deathrattle": {
+    "class": "MetaSpell",
+    "spells": [
+      {
+        "class": "HealSpell",
+        "target": "FRIENDLY_HERO",
+        "value": 6
+      },
+      {
+        "class": "SummonRandomMinionFilteredSpell",
+        "cardFilter": {
+          "class": "CardFilter",
+          "cardType": "MINION",
+          "manaCost": 6
+        }
+      }
+    ]
+  },
+  "attributes": {
+    "TAUNT": true,
+    "DEATHRATTLES": true
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

@@ -1,0 +1,33 @@
+{
+  "id": "minion_niuzao",
+  "name": "Niuzao",
+  "baseManaCost": 7,
+  "type": "MINION",
+  "baseAttack": 7,
+  "baseHp": 6,
+  "heroClass": "HUNTER",
+  "rarity": "LEGENDARY",
+  "race": "BEAST",
+  "description": "Whenever this attacks, deal damage equal to its Attack to another random enemy minion.",
+  "trigger": {
+    "eventTrigger": {
+      "class": "AfterPhysicalAttackTrigger",
+      "sourcePlayer": "SELF",
+      "sourceEntityType": "MINION",
+      "hostTargetType": "IGNORE_OTHER_SOURCES"
+    },
+    "spell": {
+      "class": "MissilesSpell",
+      "target": "ENEMY_MINIONS",
+      "value": {
+        "class": "AttributeValueProvider",
+        "target": "SELF",
+        "attribute": "ATTACK"
+      },
+      "howMany": 1
+    }
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

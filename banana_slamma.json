@@ -1,0 +1,26 @@
+{
+  "id": "minion_banana_slamma",
+  "name": "Banana Slamma",
+  "baseManaCost": 6,
+  "type": "MINION",
+  "baseAttack": 3,
+  "baseHp": 6,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "race": "BEAST",
+  "description": "After you summon a Beast, double its Attack.",
+  "trigger": {
+    "eventTrigger": {
+      "class": "AfterMinionSummonedTrigger",
+      "targetPlayer": "SELF",
+      "race": "BEAST"
+    },
+    "spell": {
+      "class": "DoubleAttackSpell",
+      "target": "EVENT_TARGET"
+    }
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

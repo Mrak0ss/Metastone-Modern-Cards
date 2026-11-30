@@ -1,0 +1,34 @@
+{
+  "id": "minion_vaultkeeper",
+  "name": "Vaultkeeper",
+  "baseManaCost": 5,
+  "type": "MINION",
+  "baseAttack": 3,
+  "baseHp": 3,
+  "heroClass": "ANY",
+  "rarity": "COMMON",
+  "race": "MECH",
+  "description": "Battlecry and Deathrattle: Give adjacent minions +2/+2.",
+  "battlecry": {
+    "targetSelection": "NONE",
+    "spell": {
+      "class": "BuffSpell",
+      "target": "ADJACENT_MINIONS",
+      "attackBonus": 2,
+      "hpBonus": 2
+    }
+  },
+  "deathrattle": {
+    "class": "BuffSpell",
+    "target": "ADJACENT_MINIONS",
+    "attackBonus": 2,
+    "hpBonus": 2
+  },
+  "attributes": {
+    "BATTLECRY": true,
+    "DEATHRATTLES": true
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}
