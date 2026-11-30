@@ -1,0 +1,27 @@
+{
+  "id": "minion_lokholar_frostforger",
+  "name": "Lokholar, Frostforger",
+  "baseManaCost": 6,
+  "type": "MINION",
+  "baseAttack": 8,
+  "baseHp": 5,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "race": "ELEMENTAL",
+  "description": "At the end of your turn, give your other minions +3/+2.",
+  "trigger": {
+    "eventTrigger": {
+      "class": "TurnEndTrigger",
+      "targetPlayer": "SELF"
+    },
+    "spell": {
+      "class": "BuffSpell",
+      "target": "OTHER_FRIENDLY_MINIONS",
+      "attackBonus": 3,
+      "hpBonus": 2
+    }
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}
