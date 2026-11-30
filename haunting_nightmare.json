@@ -1,0 +1,21 @@
+{
+  "id": "minion_haunting_nightmare",
+  "name": "Haunting Nightmare",
+  "baseManaCost": 3,
+  "type": "MINION",
+  "baseAttack": 2,
+  "baseHp": 2,
+  "heroClass": "PRIEST",
+  "rarity": "RARE",
+  "description": "Deathrattle: Summon a 4/4 Shade.",
+  "deathrattle": {
+    "class": "SummonSpell",
+    "card": "token_haunting_nightmare_shade"
+  },
+  "attributes": {
+    "DEATHRATTLES": true
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

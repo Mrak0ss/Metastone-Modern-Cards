@@ -1,0 +1,13 @@
+{
+  "id": "token_haunting_nightmare_shade",
+  "name": "Shade",
+  "baseManaCost": 1,
+  "type": "MINION",
+  "baseAttack": 4,
+  "baseHp": 4,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "collectible": false,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

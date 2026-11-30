@@ -1,0 +1,25 @@
+{
+  "id": "minion_harmless_bonehead",
+  "name": "Harmless Bonehead",
+  "baseManaCost": 2,
+  "type": "MINION",
+  "baseAttack": 1,
+  "baseHp": 1,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "race": "ANY",
+  "description": "Deathrattle: Summon two 1/1 Skeletons.",
+  "deathrattle": {
+    "class": "SummonSpell",
+    "cards": [
+      "token_skeleton",
+      "token_skeleton"
+    ]
+  },
+  "attributes": {
+    "DEATHRATTLES": true
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

@@ -1,0 +1,17 @@
+{
+  "id": "token_risen_rider_reborn",
+  "name": "Risen Rider",
+  "baseManaCost": 1,
+  "type": "MINION",
+  "baseAttack": 2,
+  "baseHp": 1,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "description": "Taunt.",
+  "attributes": {
+    "TAUNT": true
+  },
+  "collectible": false,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

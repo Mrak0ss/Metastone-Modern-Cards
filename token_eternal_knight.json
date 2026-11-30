@@ -1,0 +1,13 @@
+{
+  "id": "token_eternal_knight",
+  "name": "Eternal Knight",
+  "baseManaCost": 3,
+  "type": "MINION",
+  "baseAttack": 4,
+  "baseHp": 2,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "collectible": false,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

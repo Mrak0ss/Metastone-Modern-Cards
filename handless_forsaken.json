@@ -1,0 +1,22 @@
+{
+  "id": "minion_handless_forsaken",
+  "name": "Handless Forsaken",
+  "baseManaCost": 2,
+  "type": "MINION",
+  "baseAttack": 2,
+  "baseHp": 1,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "race": "UNDEAD",
+  "description": "Deathrattle: Summon a 2/1 Hand with Reborn.",
+  "deathrattle": {
+    "class": "SummonSpell",
+    "card": "token_handless_hand"
+  },
+  "attributes": {
+    "DEATHRATTLES": true
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

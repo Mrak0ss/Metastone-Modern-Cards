@@ -1,0 +1,22 @@
+{
+  "id": "token_handless_hand",
+  "name": "Hand",
+  "baseManaCost": 1,
+  "type": "MINION",
+  "baseAttack": 2,
+  "baseHp": 1,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "race": "UNDEAD",
+  "description": "Reborn.",
+  "deathrattle": {
+    "class": "SummonSpell",
+    "card": "token_handless_hand_reborn"
+  },
+  "attributes": {
+    "DEATHRATTLES": true
+  },
+  "collectible": false,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

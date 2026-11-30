@@ -1,0 +1,25 @@
+{
+  "id": "minion_cadaver_caretaker",
+  "name": "Cadaver Caretaker",
+  "baseManaCost": 3,
+  "type": "MINION",
+  "baseAttack": 3,
+  "baseHp": 3,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "description": "Deathrattle: Summon three 1/1 Skeletons.",
+  "deathrattle": {
+    "class": "SummonSpell",
+    "cards": [
+      "token_skeleton",
+      "token_skeleton",
+      "token_skeleton"
+    ]
+  },
+  "attributes": {
+    "DEATHRATTLES": true
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

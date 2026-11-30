@@ -1,0 +1,21 @@
+{
+  "id": "token_eternal_summoner_reborn",
+  "name": "Eternal Summoner",
+  "baseManaCost": 6,
+  "type": "MINION",
+  "baseAttack": 8,
+  "baseHp": 1,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "description": "Deathrattle: Summon an Eternal Knight.",
+  "deathrattle": {
+    "class": "SummonSpell",
+    "card": "token_eternal_knight"
+  },
+  "attributes": {
+    "DEATHRATTLES": true
+  },
+  "collectible": false,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}
