@@ -1,0 +1,28 @@
+{
+  "id": "spell_wealthy_bounty",
+  "name": "Wealthy Bounty",
+  "baseManaCost": 0,
+  "type": "SPELL",
+  "heroClass": "ROGUE",
+  "rarity": "FREE",
+  "description": "Add two Coins to your hand.",
+  "targetSelection": "NONE",
+  "spell": {
+    "class": "MetaSpell",
+    "spells": [
+      {
+        "class": "ReceiveCardSpell",
+        "targetPlayer": "SELF",
+        "card": "spell_the_coin"
+      },
+      {
+        "class": "ReceiveCardSpell",
+        "targetPlayer": "SELF",
+        "card": "spell_the_coin"
+      }
+    ]
+  },
+  "collectible": false,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

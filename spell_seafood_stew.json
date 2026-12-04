@@ -1,0 +1,19 @@
+{
+  "id": "spell_seafood_stew",
+  "name": "Seafood Stew",
+  "baseManaCost": 0,
+  "type": "SPELL",
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "description": "Give a minion +1/+1.",
+  "targetSelection": "MINIONS",
+  "spell": {
+    "class": "BuffSpell",
+    "target": "TARGET",
+    "attackBonus": 1,
+    "hpBonus": 1
+  },
+  "collectible": false,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

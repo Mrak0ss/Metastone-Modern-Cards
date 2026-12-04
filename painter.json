@@ -1,0 +1,41 @@
+{
+  "id": "minion_primitive_painter",
+  "name": "Primitive Painter",
+  "baseManaCost": 6,
+  "type": "MINION",
+  "baseAttack": 3,
+  "baseHp": 7,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "race": "MURLOC",
+  "description": "After you play a card that costs 3 or less, give your Murlocs +1/+2.",
+  "trigger": {
+    "eventTrigger": {
+      "class": "CardPlayedTrigger",
+      "targetPlayer": "SELF",
+      "queueCondition": {
+        "class": "ComparisonCondition",
+        "value1": {
+          "class": "PlayerAttributeValueProvider",
+          "playerAttribute": "LAST_MANA_COST"
+        },
+        "value2": 3,
+        "operation": "LESS_OR_EQUAL"
+      }
+    },
+    "spell": {
+      "class": "BuffSpell",
+      "target": "FRIENDLY_MINIONS",
+      "attackBonus": 1,
+      "hpBonus": 2,
+      "filter": {
+        "class": "CardFilter",
+        "cardType": "MINION",
+        "race": "MURLOC"
+      }
+    }
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

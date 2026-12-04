@@ -1,0 +1,25 @@
+{
+  "id": "minion_patrolling_gargoyle",
+  "name": "Patrolling Gargoyle",
+  "baseManaCost": 3,
+  "type": "MINION",
+  "baseAttack": 3,
+  "baseHp": 3,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "description": "Battlecry: Get an Unholy Ritual.",
+  "battlecry": {
+    "targetSelection": "NONE",
+    "spell": {
+      "class": "ReceiveCardSpell",
+      "targetPlayer": "SELF",
+      "card": "spell_unholy_ritual"
+    }
+  },
+  "attributes": {
+    "BATTLECRY": true
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

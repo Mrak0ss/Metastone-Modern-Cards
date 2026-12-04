@@ -1,0 +1,32 @@
+{
+  "id": "minion_deepwater_chieftain",
+  "name": "Deepwater Chieftain",
+  "baseManaCost": 4,
+  "type": "MINION",
+  "baseAttack": 3,
+  "baseHp": 2,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "race": "MURLOC",
+  "description": "Battlecry and Deathrattle: Get a Deepwater Clan.",
+  "battlecry": {
+    "targetSelection": "NONE",
+    "spell": {
+      "class": "ReceiveCardSpell",
+      "targetPlayer": "SELF",
+      "card": "spell_deepwater_clan"
+    }
+  },
+  "deathrattle": {
+    "class": "ReceiveCardSpell",
+    "targetPlayer": "SELF",
+    "card": "spell_deepwater_clan"
+  },
+  "attributes": {
+    "BATTLECRY": true,
+    "DEATHRATTLES": true
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

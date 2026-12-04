@@ -1,0 +1,35 @@
+{
+  "id": "minion_lost_city_looter",
+  "name": "Lost City Looter",
+  "baseManaCost": 3,
+  "type": "MINION",
+  "baseAttack": 1,
+  "baseHp": 1,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "race": "PIRATE",
+  "description": "Taunt. At the end of your turn, get a random Bounty.",
+  "trigger": {
+    "eventTrigger": {
+      "class": "TurnEndTrigger",
+      "targetPlayer": "SELF"
+    },
+    "spell": {
+      "class": "ReceiveRandomCardSpell",
+      "targetPlayer": "SELF",
+      "cards": [
+        "spell_hostile_bounty",
+        "spell_healthy_bounty",
+        "spell_wealthy_bounty",
+        "spell_friendly_bounty",
+        "spell_selfish_bounty"
+      ]
+    }
+  },
+  "attributes": {
+    "TAUNT": true
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

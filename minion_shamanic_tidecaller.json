@@ -1,0 +1,48 @@
+{
+  "id": "minion_shamanic_tidecaller",
+  "name": "Shamanic Tidecaller",
+  "baseManaCost": 7,
+  "type": "MINION",
+  "baseAttack": 6,
+  "baseHp": 9,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "race": "MURLOC",
+  "description": "Whenever you cast a spell, give Murlocs in your hand and on the board +3/+3.",
+  "trigger": {
+    "eventTrigger": {
+      "class": "SpellCastedTrigger",
+      "sourcePlayer": "SELF"
+    },
+    "spell": {
+      "class": "MetaSpell",
+      "spells": [
+        {
+          "class": "BuffSpell",
+          "target": "FRIENDLY_HAND",
+          "attackBonus": 3,
+          "hpBonus": 3,
+          "filter": {
+            "class": "CardFilter",
+            "cardType": "MINION",
+            "race": "MURLOC"
+          }
+        },
+        {
+          "class": "BuffSpell",
+          "target": "FRIENDLY_MINIONS",
+          "attackBonus": 3,
+          "hpBonus": 3,
+          "filter": {
+            "class": "CardFilter",
+            "cardType": "MINION",
+            "race": "MURLOC"
+          }
+        }
+      ]
+    }
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

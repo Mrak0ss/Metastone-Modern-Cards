@@ -1,0 +1,34 @@
+{
+  "id": "minion_bigwig_bandit",
+  "name": "Bigwig Bandit",
+  "baseManaCost": 5,
+  "type": "MINION",
+  "baseAttack": 4,
+  "baseHp": 6,
+  "heroClass": "ROGUE",
+  "rarity": "FREE",
+  "race": "PIRATE",
+  "description": "Rally: Get a random Bounty.",
+  "trigger": {
+    "eventTrigger": {
+      "class": "AfterPhysicalAttackTrigger",
+      "sourcePlayer": "SELF",
+      "sourceEntityType": "MINION",
+      "hostTargetType": "IGNORE_OTHER_SOURCES"
+    },
+    "spell": {
+      "class": "ReceiveRandomCardSpell",
+      "targetPlayer": "SELF",
+      "cards": [
+        "spell_hostile_bounty",
+        "spell_healthy_bounty",
+        "spell_wealthy_bounty",
+        "spell_friendly_bounty",
+        "spell_selfish_bounty"
+      ]
+    }
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

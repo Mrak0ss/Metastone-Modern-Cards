@@ -1,0 +1,32 @@
+{
+  "id": "minion_lovesick_balladist",
+  "name": "Lovesick Balladist",
+  "baseManaCost": 3,
+  "type": "MINION",
+  "baseAttack": 3,
+  "baseHp": 4,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "race": "PIRATE",
+  "description": "Battlecry: Give a random friendly Pirate +1 Health.",
+  "battlecry": {
+    "targetSelection": "NONE",
+    "spell": {
+      "class": "BuffSpell",
+      "target": "FRIENDLY_MINIONS",
+      "hpBonus": 1,
+      "filter": {
+        "class": "CardFilter",
+        "cardType": "MINION",
+        "race": "PIRATE"
+      },
+      "randomTarget": true
+    }
+  },
+  "attributes": {
+    "BATTLECRY": true
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

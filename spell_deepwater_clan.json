@@ -1,0 +1,35 @@
+{
+  "id": "spell_deepwater_clan",
+  "name": "Deepwater Clan",
+  "baseManaCost": 4,
+  "type": "SPELL",
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "description": "Give a minion +2/+2. Give your Murlocs +2/+2.",
+  "targetSelection": "MINIONS",
+  "spell": {
+    "class": "MetaSpell",
+    "spells": [
+      {
+        "class": "BuffSpell",
+        "target": "TARGET",
+        "attackBonus": 2,
+        "hpBonus": 2
+      },
+      {
+        "class": "BuffSpell",
+        "target": "FRIENDLY_MINIONS",
+        "attackBonus": 2,
+        "hpBonus": 2,
+        "filter": {
+          "class": "CardFilter",
+          "cardType": "MINION",
+          "race": "MURLOC"
+        }
+      }
+    ]
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

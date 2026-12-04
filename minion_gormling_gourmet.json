@@ -1,0 +1,33 @@
+{
+  "id": "minion_gormling_gourmet",
+  "name": "Gormling Gourmet",
+  "baseManaCost": 4,
+  "type": "MINION",
+  "baseAttack": 4,
+  "baseHp": 3,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "race": "MURLOC",
+  "description": "Taunt. Battlecry and Deathrattle: Get a Seafood Stew.",
+  "battlecry": {
+    "targetSelection": "NONE",
+    "spell": {
+      "class": "ReceiveCardSpell",
+      "targetPlayer": "SELF",
+      "card": "spell_seafood_stew"
+    }
+  },
+  "deathrattle": {
+    "class": "ReceiveCardSpell",
+    "targetPlayer": "SELF",
+    "card": "spell_seafood_stew"
+  },
+  "attributes": {
+    "BATTLECRY": true,
+    "DEATHRATTLES": true,
+    "TAUNT": true
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

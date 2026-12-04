@@ -1,0 +1,32 @@
+{
+  "id": "minion_ambitious_recruit",
+  "name": "Ambitious Recruit",
+  "baseManaCost": 6,
+  "type": "MINION",
+  "baseAttack": 6,
+  "baseHp": 6,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "race": "MURLOC",
+  "description": "Battlecry: Give a random minion in your hand +6/+6.",
+  "battlecry": {
+    "targetSelection": "NONE",
+    "spell": {
+      "class": "BuffSpell",
+      "target": "FRIENDLY_HAND",
+      "attackBonus": 6,
+      "hpBonus": 6,
+      "filter": {
+        "class": "CardFilter",
+        "cardType": "MINION"
+      },
+      "randomTarget": true
+    }
+  },
+  "attributes": {
+    "BATTLECRY": true
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

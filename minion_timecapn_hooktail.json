@@ -1,0 +1,26 @@
+{
+  "id": "minion_timecapn_hooktail",
+  "name": "Timecap'n Hooktail",
+  "baseManaCost": 2,
+  "type": "MINION",
+  "baseAttack": 1,
+  "baseHp": 4,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "race": "PIRATE",
+  "description": "Whenever you cast a spell, give your minions +1 Attack.",
+  "trigger": {
+    "eventTrigger": {
+      "class": "SpellCastedTrigger",
+      "sourcePlayer": "SELF"
+    },
+    "spell": {
+      "class": "BuffSpell",
+      "target": "FRIENDLY_MINIONS",
+      "attackBonus": 1
+    }
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

@@ -1,0 +1,44 @@
+{
+  "id": "minion_shipwrecked_rascal",
+  "name": "Shipwrecked Rascal",
+  "baseManaCost": 5,
+  "type": "MINION",
+  "baseAttack": 5,
+  "baseHp": 4,
+  "heroClass": "ROGUE",
+  "rarity": "FREE",
+  "race": "PIRATE",
+  "description": "Battlecry and Deathrattle: Get a random Bounty.",
+  "battlecry": {
+    "targetSelection": "NONE",
+    "spell": {
+      "class": "ReceiveRandomCardSpell",
+      "targetPlayer": "SELF",
+      "cards": [
+        "spell_hostile_bounty",
+        "spell_healthy_bounty",
+        "spell_wealthy_bounty",
+        "spell_friendly_bounty",
+        "spell_selfish_bounty"
+      ]
+    }
+  },
+  "deathrattle": {
+    "class": "ReceiveRandomCardSpell",
+    "targetPlayer": "SELF",
+    "cards": [
+      "spell_hostile_bounty",
+      "spell_healthy_bounty",
+      "spell_wealthy_bounty",
+      "spell_friendly_bounty",
+      "spell_selfish_bounty"
+    ]
+  },
+  "attributes": {
+    "BATTLECRY": true,
+    "DEATHRATTLES": true
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

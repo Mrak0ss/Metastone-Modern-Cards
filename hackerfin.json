@@ -1,0 +1,27 @@
+{
+  "id": "minion_hackerfin",
+  "name": "Hackerfin",
+  "baseManaCost": 4,
+  "type": "MINION",
+  "baseAttack": 5,
+  "baseHp": 3,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "race": "MURLOC",
+  "description": "Battlecry: Give your other minions +1/+1.",
+  "battlecry": {
+    "targetSelection": "NONE",
+    "spell": {
+      "class": "BuffSpell",
+      "target": "OTHER_FRIENDLY_MINIONS",
+      "attackBonus": 1,
+      "hpBonus": 1
+    }
+  },
+  "attributes": {
+    "BATTLECRY": true
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

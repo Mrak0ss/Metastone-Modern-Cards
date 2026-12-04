@@ -1,0 +1,19 @@
+{
+  "id": "spell_selfish_bounty",
+  "name": "Selfish Bounty",
+  "baseManaCost": 6,
+  "type": "SPELL",
+  "heroClass": "ROGUE",
+  "rarity": "FREE",
+  "description": "Give a minion +6/+6.",
+  "targetSelection": "MINIONS",
+  "spell": {
+    "class": "BuffSpell",
+    "target": "TARGET",
+    "attackBonus": 6,
+    "hpBonus": 6
+  },
+  "collectible": false,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}
