@@ -1,7 +1,7 @@
 {
   "id": "token_eternal_summoner_reborn",
   "name": "Eternal Summoner",
-  "baseManaCost": 6,
+  "baseManaCost": 7,
   "type": "MINION",
   "baseAttack": 8,
   "baseHp": 1,

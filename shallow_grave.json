@@ -1,0 +1,25 @@
+{
+  "id": "spell_shallow_grave",
+  "name": "Shallow Grave",
+  "baseManaCost": 2,
+  "type": "SPELL",
+  "heroClass": "WARLOCK",
+  "rarity": "EPIC",
+  "description": "Trigger a friendly minion's Deathrattle, then destroy it.",
+  "targetSelection": "MINIONS",
+  "spell": {
+    "class": "MetaSpell",
+    "spells": [
+      {
+        "class": "TriggerDeathrattleSpell"
+      },
+      {
+        "class": "DestroySpell",
+        "target": "TARGET"
+      }
+    ]
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

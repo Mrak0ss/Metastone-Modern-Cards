@@ -1,0 +1,52 @@
+{
+  "id": "minion_stone_trogg",
+  "name": "Stone Trogg",
+  "baseManaCost": 8,
+  "type": "MINION",
+  "baseAttack": 8,
+  "baseHp": 8,
+  "heroClass": "ANY",
+  "rarity": "EPIC",
+  "description": "Battlecry: Deal 6 damage to a minion. If it survives, gain +6 Health and Taunt.",
+  "battlecry": {
+    "targetSelection": "MINIONS",
+    "spell": {
+      "class": "MetaSpell",
+      "spells": [
+        {
+          "class": "DamageSpell",
+          "value": 6
+        },
+        {
+          "class": "ConditionalSpell",
+          "spell": {
+            "class": "MetaSpell",
+            "spells": [
+              {
+                "class": "BuffSpell",
+                "target": "SELF",
+                "hpBonus": 6
+              },
+              {
+                "class": "AddAttributeSpell",
+                "target": "SELF",
+                "attribute": "TAUNT"
+              }
+            ]
+          },
+          "condition": {
+            "class": "IsDeadCondition",
+            "target": "TARGET",
+            "invert": true
+          }
+        }
+      ]
+    }
+  },
+  "attributes": {
+    "BATTLECRY": true
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

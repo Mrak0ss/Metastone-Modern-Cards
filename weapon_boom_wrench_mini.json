@@ -1,0 +1,26 @@
+{
+  "id": "weapon_boom_wrench_mini",
+  "name": "Boom Wrench (Mini)",
+  "baseManaCost": 1,
+  "type": "WEAPON",
+  "damage": 1,
+  "durability": 1,
+  "heroClass": "WARRIOR",
+  "rarity": "FREE",
+  "description": "Mini. Deathrattle: Trigger the Deathrattle of a random friendly Mech.",
+  "deathrattle": {
+    "class": "TriggerDeathrattleSpell",
+    "target": "FRIENDLY_MINIONS",
+    "filter": {
+      "class": "CardFilter",
+      "race": "MECH"
+    },
+    "randomTarget": true
+  },
+  "attributes": {
+    "DEATHRATTLES": true
+  },
+  "collectible": false,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}
