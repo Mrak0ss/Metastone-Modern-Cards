@@ -1,0 +1,40 @@
+
+{
+  "id": "minion_glowscale",
+  "name": "Glowscale",
+  "baseManaCost": 5,
+  "type": "MINION",
+  "baseAttack": 4,
+  "baseHp": 6,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "race": "NAGA",
+  "description": "Taunt. Spellcraft: Give a minion Divine Shield until next turn.",
+  "battlecry": {
+    "targetSelection": "NONE",
+    "spell": {
+      "class": "ReceiveCardSpell",
+      "targetPlayer": "SELF",
+      "card": "spell_glowscale_spellcraft"
+    }
+  },
+  "trigger": {
+    "eventTrigger": {
+      "class": "TurnEndTrigger",
+      "targetPlayer": "OPPONENT"
+    },
+    "spell": {
+      "class": "ReceiveCardSpell",
+      "targetPlayer": "SELF",
+      "card": "spell_glowscale_spellcraft"
+    }
+  },
+  "attributes": {
+    "BATTLECRY": true,
+    "TAUNT": true
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}
+

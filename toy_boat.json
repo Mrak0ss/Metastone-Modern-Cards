@@ -1,0 +1,26 @@
+
+{
+  "id": "minion_toy_boat",
+  "name": "Toy Boat",
+  "baseManaCost": 2,
+  "type": "MINION",
+  "baseAttack": 2,
+  "baseHp": 3,
+  "heroClass": "ROGUE",
+  "rarity": "COMMON",
+  "description": "After you summon a Pirate, draw a card.",
+  "trigger": {
+    "eventTrigger": {
+      "class": "AfterMinionSummonedTrigger",
+      "targetPlayer": "SELF",
+      "race": "PIRATE"
+    },
+    "spell": {
+      "class": "DrawCardSpell",
+      "targetPlayer": "SELF"
+    }
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}
