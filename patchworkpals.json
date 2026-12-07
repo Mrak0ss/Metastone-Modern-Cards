@@ -1,0 +1,74 @@
+{
+    "name": "Patchwork Pals",
+    "baseManaCost": 2,
+    "type": "SPELL",
+    "heroClass": "HUNTER",
+    "rarity": "RARE",
+    "description": "Get all 3 Animal Companions.",
+    "targetSelection": "NONE",
+    "spell": {
+        "class": "MetaSpell",
+        "spells": [
+            {
+                "class": "ReceiveCardSpell",
+                "targetPlayer": "SELF",
+                "card": "token_huffer"
+            },
+            {
+                "class": "ReceiveCardSpell",
+                "targetPlayer": "SELF",
+                "card": "token_misha"
+            },
+            {
+                "class": "ReceiveCardSpell",
+                "targetPlayer": "SELF",
+                "card": "token_leokk"
+            },
+            {
+                "class": "CardCostModifierSpell",
+                "target": "FRIENDLY_HAND",
+                "filter": {
+                    "class": "SpecificCardFilter",
+                    "cardId": "token_huffer"
+                },
+                "cardCostModifier": {
+                    "class": "CardCostModifier",
+                    "target": "EVENT_TARGET",
+                    "operation": "SUBTRACT",
+                    "value": 1
+                }
+            },
+            {
+                "class": "CardCostModifierSpell",
+                "target": "FRIENDLY_HAND",
+                "filter": {
+                    "class": "SpecificCardFilter",
+                    "cardId": "token_misha"
+                },
+                "cardCostModifier": {
+                    "class": "CardCostModifier",
+                    "target": "EVENT_TARGET",
+                    "operation": "SUBTRACT",
+                    "value": 1
+                }
+            },
+            {
+                "class": "CardCostModifierSpell",
+                "target": "FRIENDLY_HAND",
+                "filter": {
+                    "class": "SpecificCardFilter",
+                    "cardId": "token_leokk"
+                },
+                "cardCostModifier": {
+                    "class": "CardCostModifier",
+                    "target": "EVENT_TARGET",
+                    "operation": "SUBTRACT",
+                    "value": 1
+                }
+            }
+        ]
+    },
+    "collectible": true,
+    "set": "CUSTOM",
+    "fileFormatVersion": 1
+}

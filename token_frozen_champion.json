@@ -1,0 +1,26 @@
+{
+  "id": "token_frozen_champion",
+  "name": "Frozen Champion",
+  "baseManaCost": 1,
+  "type": "MINION",
+  "baseAttack": 0,
+  "baseHp": 1,
+  "heroClass": "ANY",
+  "rarity": "FREE",
+  "description": "Deathrattle: Add a random Legendary minion to your hand.",
+  "deathrattle": {
+    "class": "ReceiveCardSpell",
+    "targetPlayer": "SELF",
+    "cardFilter": {
+      "class": "CardFilter",
+      "cardType": "MINION",
+      "rarity": "LEGENDARY"
+    }
+  },
+  "attributes": {
+    "DEATHRATTLES": true
+  },
+  "collectible": false,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}

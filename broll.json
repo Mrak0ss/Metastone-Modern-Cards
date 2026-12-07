@@ -1,0 +1,28 @@
+{
+  "id": "minion_broll_bearmantle",
+  "name": "Broll Bearmantle",
+  "baseManaCost": 5,
+  "type": "MINION",
+  "baseAttack": 3,
+  "baseHp": 5,
+  "heroClass": "HUNTER",
+  "rarity": "LEGENDARY",
+  "description": "After you cast a spell, summon a random Animal Companion.",
+  "trigger": {
+    "eventTrigger": {
+      "class": "SpellCastedTrigger",
+      "targetPlayer": "SELF"
+    },
+    "spell": {
+      "class": "SummonRandomSpell",
+      "cards": [
+        "token_huffer",
+        "token_misha",
+        "token_leokk"
+      ]
+    }
+  },
+  "collectible": true,
+  "set": "CUSTOM",
+  "fileFormatVersion": 1
+}
