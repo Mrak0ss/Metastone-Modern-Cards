@@ -1,0 +1,28 @@
+{
+    "name": "Druid Training",
+    "baseManaCost": 1,
+    "type": "SPELL",
+    "heroClass": "DRUID",
+    "rarity": "RARE",
+    "description": "Choose a friendly minion. Freeze it and a random enemy minion.",
+    "targetSelection": "FRIENDLY_MINIONS",
+    "spell": {
+        "class": "MetaSpell",
+        "spells": [
+            {
+                "class": "AddAttributeSpell",
+                "target": "TARGET",
+                "attribute": "FROZEN"
+            },
+            {
+                "class": "AddAttributeSpell",
+                "target": "ENEMY_MINIONS",
+                "attribute": "FROZEN",
+                "randomTarget": true
+            }
+        ]
+    },
+    "collectible": true,
+    "set": "CUSTOM",
+    "fileFormatVersion": 1
+}
