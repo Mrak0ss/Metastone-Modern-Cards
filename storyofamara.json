@@ -1,0 +1,16 @@
+{
+    "name": "Story of Amara",
+    "baseManaCost": 10,
+    "type": "SPELL",
+    "heroClass": "PRIEST",
+    "rarity": "COMMON",
+    "description": "Set your hero's Health to 40.",
+    "targetSelection": "FRIENDLY_HERO",
+    "spell": {
+        "class": "SetHeroHpSpell",
+        "value": 40
+    },
+    "collectible": true,
+    "set": "CUSTOM",
+    "fileFormatVersion": 1
+}
